@@ -1,0 +1,6 @@
+{
+  "name": "Lashari CRM - Sales Intelligence Workspace",
+  "description": "Funded SaaS-grade CRM dashboard with real-time pipeline, AI report summaries, natural language search, keyboard-navigable tables, lead scoring, and role-based views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
